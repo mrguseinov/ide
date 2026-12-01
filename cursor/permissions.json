@@ -1,0 +1,49 @@
+// ~/.cursor/permissions.json
+{
+  "terminalAllowlist": [
+    "aws acm describe-", // Read a certificate's domains and expiry.
+    "aws acm list-", // List certificates.
+    "aws cloudformation describe-", // Read stack status, events, and resources.
+    "aws cloudformation get-", // Download a stack template.
+    "aws cloudformation list-", // List stacks, exports, and imports.
+    "aws cloudformation wait", // Wait until a stack operation finishes.
+    "aws cloudtrail lookup-events", // Read recent API calls from the audit log.
+    "aws codeartifact list-", // List package domains and repositories.
+    "aws configure list-profiles", // List the AWS profiles configured on this machine.
+    "aws ec2 describe-", // Read instances, security groups, networks, and volumes.
+    "aws ecr batch-get-image", // Read an image manifest without a registry password.
+    "aws ecr describe-", // Read repositories and images.
+    "aws ecs describe-", // Read services, tasks, and their definitions.
+    "aws ecs list-", // List clusters, services, and tasks.
+    "aws elbv2 describe-", // Read load balancers, rules, and target health.
+    "aws iam get-", // Read a user record or a policy document.
+    "aws iam list-", // List users, roles, and policies.
+    "aws lambda list-", // List functions.
+    "aws logs describe-", // List log groups and log streams.
+    "aws logs filter-", // Search log events by text.
+    "aws logs get-", // Read events from a log stream.
+    "aws logs tail", // Follow the latest lines of a log.
+    "aws mq describe-", // Read a broker's settings.
+    "aws mq list-", // List message brokers.
+    "aws rds describe-", // Read database instances and their settings.
+    "aws resourcegroupstaggingapi get-resources", // Find resources by their tags.
+    "aws route53 list-", // List hosted zones and DNS records.
+    "aws s3 ls", // List buckets and object keys.
+    "aws s3api get-bucket-", // Read bucket settings such as policy and versioning.
+    "aws s3api head-", // Check that a bucket exists without downloading it.
+    "aws s3api list-", // List buckets and objects through the API.
+    "aws secretsmanager describe-", // Read a secret's description and dates without its value.
+    "aws secretsmanager list-", // List secret names without reading their values.
+    "aws ssm describe-", // List managed instances and parameter names without their values.
+    "aws ssm wait", // Wait until an SSM command finishes.
+    "aws sts get-caller-identity", // Show which account and role this command runs as.
+    "cdk diff", // Compare the local stack template with what is currently deployed in AWS.
+    "docker compose logs", // Read the output of Compose services.
+    "docker compose ps", // List containers started by Compose.
+    "docker images", // List local images.
+    "docker inspect", // Read the configuration of a container or image.
+    "docker logs", // Read the output of a container.
+    "docker ps", // List running containers.
+    "uv run pre-commit run", // Run the project's pre-commit hooks.
+  ]
+}
