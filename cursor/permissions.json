@@ -49,5 +49,9 @@
     "docker logs", // Read the output of a container.
     "docker ps", // List running containers.
     "uv run pre-commit run", // Run the project's pre-commit hooks.
+    "uv run pytest", // Run the project's pytest suite.
+    "uv run ruff check", // Lint Python with ruff.
+    "uv run ruff format", // Format Python with ruff.
+    "uv run ty check", // Type-check Python with ty.
   ]
 }
