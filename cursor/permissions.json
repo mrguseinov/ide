@@ -42,12 +42,18 @@
     "aws ssm wait", // Wait until an SSM command finishes.
     "aws sts get-caller-identity", // Show which account and role this command runs as.
     "cdk diff", // Compare the local stack template with what is currently deployed in AWS.
+    "docker compose config --quiet", // Validate a Compose file without printing it.
+    "docker compose config --services", // List Compose service names.
     "docker compose logs", // Read the output of Compose services.
     "docker compose ps", // List containers started by Compose.
     "docker images", // List local images.
     "docker inspect", // Read the configuration of a container or image.
     "docker logs", // Read the output of a container.
     "docker ps", // List running containers.
+    "ps", // List processes.
+    "pgrep", // Find processes by name.
+    "date", // Print the current time.
+    "echo", // Print a label in a read-only command.
     "uv run pre-commit run", // Run the project's pre-commit hooks.
     "uv run pytest", // Run the project's pytest suite.
     "uv run ruff check", // Lint Python with ruff.
