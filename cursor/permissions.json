@@ -52,6 +52,7 @@
     "docker ps", // List running containers.
     "ps", // List processes.
     "pgrep", // Find processes by name.
+    "curl https://*heraldlabs.ca*", // Read Herald service URLs, including health paths.
     "date", // Print the current time.
     "echo", // Print a label in a read-only command.
     "uv run pre-commit run", // Run the project's pre-commit hooks.
